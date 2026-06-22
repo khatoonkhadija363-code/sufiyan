@@ -1,0 +1,6 @@
+{
+  "name": "Voltix Electronics",
+  "description": "Voltix Electronics is Guwahati's premier luxury technology showroom offering interactive shopping, robust product comparisons, EMI calculations, real-time AI assistance, and seamless appliance repair bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
